@@ -1,0 +1,1 @@
+A initial FastAPI project to create REstAPI
